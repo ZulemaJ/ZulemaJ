@@ -9,7 +9,7 @@
 
 * * *
 
-## 👩‍💻 About Me
+## 👩‍💻 Who am I
 
 - 🎓 Certified: **OSCP**, **OSCP+**, **eJPT**
 - 🚩 Currently working towards **OSEP** (OffSec Experienced Penetration Tester)
