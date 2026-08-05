@@ -5,7 +5,7 @@
 ![eJPT](https://img.shields.io/badge/eJPT-Certified-blue?style=flat)
 ![OSEP](https://img.shields.io/badge/OSEP-In%20Progress-yellow?style=flat)
 
-🔐 Offensive security enthusiast | Open to **Penetration Tester** roles
+🔐 *Certified Troublemaker* | Offensive security enthusiast | Open to **Penetration Tester** roles
 
 * * *
 
