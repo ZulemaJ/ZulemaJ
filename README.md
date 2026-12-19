@@ -3,7 +3,7 @@
 ![GitHub](https://img.shields.io/badge/GitHub-Penetration%20Tester-181717?style=flat&logo=github)
 ![OSCP](https://img.shields.io/badge/OSCP-Certified-red?style=flat)
 ![eJPT](https://img.shields.io/badge/eJPT-Certified-blue?style=flat)
-![OSEP](https://img.shields.io/badge/OSCP-Certified-green?style=flat)
+![OSEP](https://img.shields.io/badge/OSEP-Certified-green?style=flat)
 
 🔐 **Certified Troublemaker** | Offensive security enthusiast | Open to **Penetration Tester** roles
 
