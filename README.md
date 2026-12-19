@@ -3,7 +3,7 @@
 ![GitHub](https://img.shields.io/badge/GitHub-Penetration%20Tester-181717?style=flat&logo=github)
 ![OSCP](https://img.shields.io/badge/OSCP-Certified-red?style=flat)
 ![eJPT](https://img.shields.io/badge/eJPT-Certified-blue?style=flat)
-![OSEP](https://img.shields.io/badge/OSEP-In%20Progress-yellow?style=flat)
+![OSEP](https://img.shields.io/badge/OSCP-Certified-green?style=flat)
 
 🔐 **Certified Troublemaker** | Offensive security enthusiast | Open to **Penetration Tester** roles
 
@@ -21,11 +21,17 @@
 ## 🔍 Current Focus
 
 - Active Directory Exploitation
-- OSEP Exam Preparation
 - Offensive Security Certification Preparation
 - Web Application Penetration Testing
 - Privilege Escalation
 - Cloud Vulnerability Assessment and Penetration Testing
+- AV Evasion
+- Network Penetration Testing
+- Network Filters Evasion
+- Social Engineering
+- Phishing
+- Red Teaming
+- CVEs Research
 
 * * *
 
