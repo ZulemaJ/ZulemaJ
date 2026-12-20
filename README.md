@@ -11,7 +11,7 @@
 
 ## 👩‍💻 Who am I
 
-- 🎓 Certified: **OSCP**, **OSCP+**, **eJPT**
+- 🎓 Certified: **eJPT**, **OSCP**, **OSCP+**, **OSEP**
 - 🚩 Currently working towards **OSEP** (OffSec Experienced Penetration Tester)
 - 🛡️ Interested in Active Directory attacks, web app pentesting, exploit development, everything that I can break. 
 - 📚 Learning through **HTB**, **HackSmarter**, **TryHackMe**, **Proving Grounds**
